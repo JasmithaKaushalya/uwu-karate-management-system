@@ -1,0 +1,12 @@
+{
+  "name": "karate-backend",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "5.3.0",
+    "mongoose": "9.14.2"
+  }
+}
